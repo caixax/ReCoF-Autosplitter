@@ -21,6 +21,8 @@ Download `LiveSplit.ReCoFSplit.dll` from the [latest release](https://github.com
 
 The settings live in the layout file, not in the split file, so nothing in a split file changes.
 
+Each release also has `SHA256SUMS` and its PGP signature `SHA256SUMS.asc`, made with the ReCoF release key (`ReCoF releases (caixax)`, fingerprint `AAA8 6952 0011 4022 91AE  6B18 2531 3F84 3590 FF2A`). How to check them is in the ReCoF README, [Verifying a download](https://github.com/caixax/ReCoF#verifying-a-download).
+
 ## Settings
 
 The page has the layout of BunnySplit's.
